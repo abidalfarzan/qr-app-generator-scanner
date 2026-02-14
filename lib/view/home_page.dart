@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:scanify/model/tickets.dart';
-import 'package:scanify/services/api_services.dart';
-import 'package:scanify/view/scanner_page.dart';
-import 'package:scanify/view/generator_page.dart';
-import 'package:scanify/view/detail_page.dart';
+import 'package:generascanify/model/tickets.dart';
+import 'package:generascanify/services/api_services.dart';
+import 'package:generascanify/view/scanner_page.dart';
+import 'package:generascanify/view/generator_page.dart';
+import 'package:generascanify/view/detail_page.dart';
 
 class HomePage extends StatefulWidget {
   const HomePage({super.key});

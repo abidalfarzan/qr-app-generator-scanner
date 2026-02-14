@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:qr_flutter/qr_flutter.dart';
-import 'package:scanify/services/api_services.dart';
+import 'package:generascanify/services/api_services.dart';
 
 // Service to add ticket via API
 final ApiServices _api = ApiServices();

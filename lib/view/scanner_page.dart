@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:mobile_scanner/mobile_scanner.dart';
-import 'package:scanify/services/api_services.dart';
+import 'package:generascanify/services/api_services.dart';
 import 'package:image_picker/image_picker.dart';
 
 class ScannerPage extends StatefulWidget {

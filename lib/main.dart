@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:scanify/view/home_page.dart';
+import 'package:generascanify/view/home_page.dart';
 
 void main() {
   runApp(const MyApp());

@@ -1,6 +1,6 @@
-# Scanify
+# Generascanify
 
-A QR Code Scanner and Generator Application.
+A QR Code Generator and Scanner Application.
 
 ## Getting Started
 
